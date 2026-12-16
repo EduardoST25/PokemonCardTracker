@@ -1,9 +1,10 @@
 # PokemonCardTracker
 This is a desktop app that I made to keep track of my pokemon card collection. With this I'm able to look through the sets I'm currently collecting to see what progress I've made.
 
-
+## Sets Page
 <img width="959" height="539" alt="image" src="https://github.com/user-attachments/assets/aa0ba128-80a0-4ba9-8376-cd297139435c" />
 
+## A Cards Page
 <img width="958" height="539" alt="image" src="https://github.com/user-attachments/assets/0930df89-060a-4360-9d3f-3dcfa6b89d83" />
 
 
