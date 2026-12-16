@@ -17,6 +17,7 @@ There are 2 .db files:
 - cache.db is the cached API data which helps the app run offline
 
 # Files
+These files are in the src branch
 - main.py: This is the MainWindow that connects the pages, background workers, and data layer
 - sets_page.py: Sets list page
 - cards_page.py: Cards page with the checkboxes, search bar, and filter
